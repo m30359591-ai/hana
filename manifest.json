@@ -1,0 +1,22 @@
+{
+  "name": "하나기업금융",
+  "short_name": "하나기업금융",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#123f4a",
+  "theme_color": "#123f4a",
+  "icons": [
+    {
+      "src": "https://lh3.googleusercontent.com/d/1gw85YMgXO31fnZBge2aunUywFT6yJT7F=s192",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://lh3.googleusercontent.com/d/1gw85YMgXO31fnZBge2aunUywFT6yJT7F=s512",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
